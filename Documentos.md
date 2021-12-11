@@ -7,3 +7,4 @@ Trello (Plantilla Kanban): [Kanban](https://trello.com/b/vjAD4V6s/planeaci%C3%B3
 Laravel Docs: [Laravel Basics](https://laravel.com/docs/8.x/routing)
 ---
 Laracast (Cursos y Entrenamiento de Laravel): [Laracast](https://laracasts.com/)
+---
