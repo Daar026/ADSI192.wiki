@@ -3,3 +3,5 @@ Bitácora de las Reuniones Diarias (Daily Meetings): [Bitácora](https://docs.go
 Drive: [Drive](https://drive.google.com/drive/folders/1fRlIMxIX461NTkkjLGXWdmt0JPExV0lu)
 ---
 Trello (Plantilla Kanban): [Kanban](https://trello.com/b/vjAD4V6s/planeaci%C3%B3n-adsi192)
+---
+Laravel Docs: [Laravel Basics](https://laravel.com/docs/8.x/routing)
