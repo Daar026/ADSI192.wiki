@@ -8,3 +8,9 @@ Laravel Docs: [Laravel Basics](https://laravel.com/docs/8.x/routing)
 ---
 Laracast (Cursos y Entrenamiento de Laravel): [Laracast](https://laracasts.com/)
 ---
+NodeJS (Server side JavaScript): [NodeJS](https://nodejs.org/es/)
+---
+ReactJS (Interfaces Gráficas): [ReactJS](https://es.reactjs.org/docs/hello-world.html)
+---
+Notion (Organización Personal): [Notion](https://www.notion.so/product?utm_source=google&utm_campaign=2075789713&utm_medium=80211061801&utm_content=453572180157&utm_term=notion&targetid=aud-840164194020:kwd-312974742&gclid=Cj0KCQiAip-PBhDVARIsAPP2xc2qLNSVXE_Pq9SJwgMPfBpB-0Joh_L-rM0PRxNrCSCj6nhgFECYKFgaAkS0EALw_wcB)
+---
